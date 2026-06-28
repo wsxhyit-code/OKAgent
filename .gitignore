@@ -1,0 +1,20 @@
+# API key
+okagent.yaml
+
+# Session data and logs
+okagent_history/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# IDE / editor
+.claude/
+.vscode/
+.idea/
+
+# Large files
+*.mp4
+*.pdf
