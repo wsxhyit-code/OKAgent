@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(New-Item *)",
+      "Bash(Get-ChildItem \"D:\\\\new_agent\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(Remove-Item -Recurse -Force \"D:\\\\new_agent\\\\okagent_history\" -ErrorAction SilentlyContinue)",
+      "Bash(Get-ChildItem D:new_agent *)",
+      "Bash(Get-ChildItem -Recurse -Depth 0 -Force D:\\\\new_agent)",
+      "Bash(Select-Object FullName, Mode, Length)",
+      "Bash(Format-Table -AutoSize -Wrap)"
+    ]
+  }
+}

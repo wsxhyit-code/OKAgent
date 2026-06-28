@@ -1,0 +1,886 @@
+2026-06-27 22:34:22 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-27 22:34:32 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-27 22:34:32 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000215089AB770>
+2026-06-27 22:34:32 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000021508A412E0> server_hostname='api.deepseek.com' timeout=120
+2026-06-27 22:34:32 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000021508A3E5D0>
+2026-06-27 22:34:32 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-27 22:34:32 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-27 22:34:32 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-27 22:34:32 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-27 22:34:32 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-27 22:34:33 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'413e981212bc7783a81e88a81fd02a02'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sat, 27 Jun 2026 14:34:32 GMT'), (b'EO-LOG-UUID', b'2259424143139722960'), (b'EO-Cache-Status', b'MISS')])
+2026-06-27 22:34:33 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-27 22:34:33 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-27 22:34:34 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 76, "output_tokens": 41}
+2026-06-27 22:34:34 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-27 22:34:34 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-27 22:34:34 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:20:01 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 09:21:01 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:21:01 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F13274D0>
+2026-06-28 09:21:01 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000205F13992E0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:21:01 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F13AE490>
+2026-06-28 09:21:01 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:21:01 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:21:01 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:21:01 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:21:01 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:21:02 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'dcbf3dbdc2aa189a94154825e159f6a1'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:21:00 GMT'), (b'EO-LOG-UUID', b'8202172628910228132'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:21:02 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:21:02 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:21:05 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 62, "output_tokens": 341}
+2026-06-28 09:21:05 | INFO  | 87e27d8c52a4 | okagent.chat | Tool call start: write_file params={"file_path": "www", "content": "沁园春·雪\n——毛泽东\n\n北国风光，千里冰封，万里雪飘。\n望长城内外，惟余莽莽；\n大河上下，顿失滔滔。\n山舞银蛇，原驰蜡象，欲与天公试比高。\n须晴日，看红装素裹，分外妖娆。\n\n江山如此多娇，引无数英雄竞折腰。\n惜秦皇汉武，略输文采；\n唐宗宋祖，稍逊风骚。\n一代天骄，成吉思汗，只识弯弓射大雕。\n俱往矣，数风流人物，还看今朝。\n"}
+2026-06-28 09:21:05 | INFO  | 87e27d8c52a4 | okagent.tools.write_file | file=www size=474 duration_ms=3
+2026-06-28 09:21:05 | INFO  | 87e27d8c52a4 | okagent.chat | Tool call done: write_file duration_ms=4 result_ok
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | response_closed.started
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | response_closed.complete
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F152D810>
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000205F1399EB0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F1425940>
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | send_request_body.complete
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'009860a2c786be88b62fec7bdc55d96d'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:21:04 GMT'), (b'EO-LOG-UUID', b'8334503483744905592'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:21:05 | INFO  | 87e27d8c52a4 | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:21:05 | DEBUG | 87e27d8c52a4 | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:21:08 | DEBUG | 87e27d8c52a4 | okagent.agent | Token usage: {"input_tokens": 132, "output_tokens": 192}
+2026-06-28 09:21:08 | DEBUG | 87e27d8c52a4 | httpcore.http11 | response_closed.started
+2026-06-28 09:21:08 | DEBUG | 87e27d8c52a4 | httpcore.http11 | response_closed.complete
+2026-06-28 09:21:08 | DEBUG | 87e27d8c52a4 | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:22:46 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:22:46 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F1426190>
+2026-06-28 09:22:46 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000205F128F790> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:22:46 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F1413410>
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'88e6842a1b3b0eb340719e47228e21c4'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:22:45 GMT'), (b'EO-LOG-UUID', b'18057995476814240512'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:22:46 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:22:46 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:22:48 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 50, "output_tokens": 206}
+2026-06-28 09:22:48 | INFO  | 2b6fe3786d17 | okagent.chat | Tool call start: find_files params={"pattern": "**/*.py"}
+2026-06-28 09:22:48 | INFO  | 2b6fe3786d17 | okagent.tools.find_files | Found 39 file(s) matching pattern=**/*.py
+2026-06-28 09:22:48 | INFO  | 2b6fe3786d17 | okagent.chat | Tool call done: find_files duration_ms=12 result_ok
+2026-06-28 09:22:48 | INFO  | c510f199a8b2 | okagent.chat | Tool call start: find_files params={"pattern": "**/*.ts"}
+2026-06-28 09:22:48 | INFO  | c510f199a8b2 | okagent.tools.find_files | No files matched pattern=**/*.ts
+2026-06-28 09:22:48 | INFO  | c510f199a8b2 | okagent.chat | Tool call done: find_files duration_ms=3 result_ok
+2026-06-28 09:22:48 | INFO  | be0056fe41eb | okagent.chat | Tool call start: find_files params={"pattern": "**/*.json"}
+2026-06-28 09:22:48 | INFO  | be0056fe41eb | okagent.tools.find_files | Found 29 file(s) matching pattern=**/*.json
+2026-06-28 09:22:48 | INFO  | be0056fe41eb | okagent.chat | Tool call done: find_files duration_ms=7 result_ok
+2026-06-28 09:22:49 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:22:49 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F13E2250>
+2026-06-28 09:22:49 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000205F28A41F0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:22:49 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F13E28B0>
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'86a725e8102aa9bdbf6358cf9079265b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:22:48 GMT'), (b'EO-LOG-UUID', b'11334646804178536670'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:22:49 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:22:49 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:22:51 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 1015, "output_tokens": 300}
+2026-06-28 09:22:51 | INFO  | 4e34455cf5b0 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/tools/registry.py"}
+2026-06-28 09:22:51 | INFO  | 4e34455cf5b0 | okagent.tools.read_file | file=okagent/tools/registry.py size=733 lines=28 offset=0 limit=28 duration_ms=9
+2026-06-28 09:22:51 | INFO  | 4e34455cf5b0 | okagent.chat | Tool call done: read_file duration_ms=9 result_ok
+2026-06-28 09:22:51 | INFO  | 065396f87d70 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/tools/base.py"}
+2026-06-28 09:22:51 | INFO  | 065396f87d70 | okagent.tools.read_file | file=okagent/tools/base.py size=706 lines=30 offset=0 limit=30 duration_ms=1
+2026-06-28 09:22:51 | INFO  | 065396f87d70 | okagent.chat | Tool call done: read_file duration_ms=1 result_ok
+2026-06-28 09:22:51 | INFO  | 0930bf6c8a52 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/tools/__init__.py"}
+2026-06-28 09:22:51 | INFO  | 0930bf6c8a52 | okagent.tools.read_file | file=okagent/tools/__init__.py size=910 lines=23 offset=0 limit=23 duration_ms=1
+2026-06-28 09:22:51 | INFO  | 0930bf6c8a52 | okagent.chat | Tool call done: read_file duration_ms=1 result_ok
+2026-06-28 09:22:51 | INFO  | 42845d5e0577 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/agent.py"}
+2026-06-28 09:22:51 | INFO  | 42845d5e0577 | okagent.tools.read_file | file=okagent/agent.py size=12270 lines=337 offset=0 limit=337 duration_ms=1
+2026-06-28 09:22:51 | INFO  | 42845d5e0577 | okagent.chat | Tool call done: read_file duration_ms=1 result_ok
+2026-06-28 09:22:52 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:22:52 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F13FA450>
+2026-06-28 09:22:52 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000205F1476A80> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:22:52 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F1453950>
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'4409c9c7953fb2bb839dadc07fa794c6'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:22:51 GMT'), (b'EO-LOG-UUID', b'6622670618673923184'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:22:52 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:22:52 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:22:53 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 3903, "output_tokens": 79}
+2026-06-28 09:22:53 | INFO  | 74b449898e15 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/tools/calculator.py"}
+2026-06-28 09:22:53 | INFO  | 74b449898e15 | okagent.tools.read_file | file=okagent/tools/calculator.py size=4269 lines=115 offset=0 limit=115 duration_ms=8
+2026-06-28 09:22:53 | INFO  | 74b449898e15 | okagent.chat | Tool call done: read_file duration_ms=9 result_ok
+2026-06-28 09:22:53 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:22:53 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F1483F20>
+2026-06-28 09:22:53 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x00000205F1476C10> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:22:53 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000205F2904500>
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'026af07bb8787ee9458364598d26abea'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:22:52 GMT'), (b'EO-LOG-UUID', b'16365737209357728227'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:22:53 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:22:53 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:23:01 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 1281, "output_tokens": 787}
+2026-06-28 09:23:01 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:23:01 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:23:01 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:28:49 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 09:29:05 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:29:05 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001D623E9BB60>
+2026-06-28 09:29:05 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001D623F15130> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:29:05 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001D623F0A990>
+2026-06-28 09:29:05 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:29:05 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:29:05 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:29:05 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:29:05 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:29:06 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'55d4aefdea03ebc7ebf9692daf8cfe2d'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:29:04 GMT'), (b'EO-LOG-UUID', b'1407026644473509501'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:29:06 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:29:06 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:29:08 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 754, "output_tokens": 245}
+2026-06-28 09:29:08 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:29:08 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:29:08 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:35:47 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 09:35:59 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 09:36:13 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:36:13 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0A0FA10>
+2026-06-28 09:36:13 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0AC9130> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:36:13 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0AAA990>
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'8974a36525f086b7f375bbfd75a3dc3c'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:36:12 GMT'), (b'EO-LOG-UUID', b'11413707954725541235'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:36:13 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:36:13 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:36:24 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 322, "output_tokens": 798}
+2026-06-28 09:36:24 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:36:24 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:36:24 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:36:47 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:36:47 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0BB1310>
+2026-06-28 09:36:47 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0AC9EB0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:36:47 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B19BA0>
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'dbbc5d416dc00407d17a427854149e25'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:36:46 GMT'), (b'EO-LOG-UUID', b'6253226016415536951'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:36:47 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:36:47 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:36:49 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 402, "output_tokens": 150}
+2026-06-28 09:36:49 | INFO  | dc59aae86e97 | okagent.chat | Tool call start: search_code params={"pattern": "context|max_tokens|token|window|compression|compress", "path": "okagent", "glob": "*.py"}
+2026-06-28 09:36:49 | INFO  | dc59aae86e97 | okagent.tools.search_code | Found 101 match(es) for pattern=context|max_tokens|token|window|compression|compress duration_ms=9
+2026-06-28 09:36:49 | INFO  | dc59aae86e97 | okagent.chat | Tool call done: search_code duration_ms=9 result_ok
+2026-06-28 09:36:49 | INFO  | 9e6c2a81fd9f | okagent.chat | Tool call start: read_file params={"file_path": "okagent/context.py"}
+2026-06-28 09:36:49 | INFO  | 9e6c2a81fd9f | okagent.tools.read_file | file=okagent/context.py size=8311 lines=278 offset=0 limit=278 duration_ms=0
+2026-06-28 09:36:49 | INFO  | 9e6c2a81fd9f | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:36:49 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:36:49 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B1A520>
+2026-06-28 09:36:49 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA200D090> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:36:49 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA08C0DD0>
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'35127ee8c3c8bab14cc469247942dc1a'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:36:48 GMT'), (b'EO-LOG-UUID', b'6630302483421963316'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:36:49 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:36:49 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:36:53 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 4514, "output_tokens": 330}
+2026-06-28 09:36:53 | INFO  | 129bdc8b6be4 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/config.py"}
+2026-06-28 09:36:53 | INFO  | 129bdc8b6be4 | okagent.tools.read_file | file=okagent/config.py size=2217 lines=75 offset=0 limit=75 duration_ms=0
+2026-06-28 09:36:53 | INFO  | 129bdc8b6be4 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:36:53 | INFO  | 9a0880dc7088 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/provider/openai.py"}
+2026-06-28 09:36:53 | INFO  | 9a0880dc7088 | okagent.tools.read_file | file=okagent/provider/openai.py size=4075 lines=91 offset=0 limit=91 duration_ms=0
+2026-06-28 09:36:53 | INFO  | 9a0880dc7088 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:36:53 | INFO  | 5eaafc380c01 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/provider/anthropic.py"}
+2026-06-28 09:36:53 | INFO  | 5eaafc380c01 | okagent.tools.read_file | file=okagent/provider/anthropic.py size=6593 lines=165 offset=0 limit=165 duration_ms=0
+2026-06-28 09:36:53 | INFO  | 5eaafc380c01 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:36:53 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:36:53 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA07456A0>
+2026-06-28 09:36:53 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA200C530> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:36:53 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA06078A0>
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'f3bc9b1a9e6e1fc136f34719b2d59870'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:36:52 GMT'), (b'EO-LOG-UUID', b'9273397162762666761'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:36:53 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:36:53 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:36:58 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 3577, "output_tokens": 556}
+2026-06-28 09:36:58 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:36:58 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:36:58 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:38:15 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:38:15 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B2B550>
+2026-06-28 09:38:15 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA08F4050> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:38:15 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B2B850>
+2026-06-28 09:38:15 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:38:15 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:38:15 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:38:15 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:38:15 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:38:16 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'94fca4ca90fcd07d88d43759ff407b24'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:38:14 GMT'), (b'EO-LOG-UUID', b'5239898196400410096'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:38:16 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:38:16 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:38:18 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 526, "output_tokens": 189}
+2026-06-28 09:38:18 | INFO  | 8fb5e0cbf27c | okagent.chat | Tool call start: read_file params={"file_path": "okagent/chat.py"}
+2026-06-28 09:38:18 | INFO  | 8fb5e0cbf27c | okagent.tools.read_file | file=okagent/chat.py size=9669 lines=226 offset=0 limit=226 duration_ms=1
+2026-06-28 09:38:18 | INFO  | 8fb5e0cbf27c | okagent.chat | Tool call done: read_file duration_ms=1 result_ok
+2026-06-28 09:38:18 | INFO  | aadc0f669b13 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/session.py"}
+2026-06-28 09:38:18 | INFO  | aadc0f669b13 | okagent.tools.read_file | file=okagent/session.py size=4523 lines=149 offset=0 limit=149 duration_ms=0
+2026-06-28 09:38:18 | INFO  | aadc0f669b13 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:38:18 | INFO  | 55d4ab25a542 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/session_manager.py"}
+2026-06-28 09:38:18 | INFO  | 55d4ab25a542 | okagent.tools.read_file | file=okagent/session_manager.py size=5815 lines=175 offset=0 limit=175 duration_ms=0
+2026-06-28 09:38:18 | INFO  | 55d4ab25a542 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:38:18 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:38:18 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B3DA90>
+2026-06-28 09:38:18 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0B3B3E0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:38:18 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B16210>
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'a4cc429b1997a41724771ad2330f1f1b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:38:17 GMT'), (b'EO-LOG-UUID', b'6254272889393570333'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:38:18 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:38:18 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:38:23 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 5365, "output_tokens": 398}
+2026-06-28 09:38:23 | INFO  | e4f23a185bf2 | okagent.chat | Tool call start: search_code params={"pattern": "追问|follow.up|continue|retry|again", "path": "okagent", "glob": "*.py"}
+2026-06-28 09:38:23 | INFO  | e4f23a185bf2 | okagent.tools.search_code | Found 11 match(es) for pattern=追问|follow.up|continue|retry|again duration_ms=9
+2026-06-28 09:38:23 | INFO  | e4f23a185bf2 | okagent.chat | Tool call done: search_code duration_ms=9 result_ok
+2026-06-28 09:38:23 | INFO  | b7513ec3b7fe | okagent.chat | Tool call start: read_file params={"file_path": "okagent/tui.py"}
+2026-06-28 09:38:23 | INFO  | b7513ec3b7fe | okagent.tools.read_file | file=okagent/tui.py size=16984 lines=498 offset=0 limit=498 duration_ms=0
+2026-06-28 09:38:23 | INFO  | b7513ec3b7fe | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:38:23 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:38:23 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA07AB770>
+2026-06-28 09:38:23 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0B50050> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:38:23 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0AFA430>
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'8b0783effb87d953b5b9ea2637e3a95b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:38:22 GMT'), (b'EO-LOG-UUID', b'7840171756363848553'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:38:23 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:38:23 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:38:32 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 4920, "output_tokens": 749}
+2026-06-28 09:38:32 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:38:32 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:38:32 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:39:20 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:39:20 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0AE2D00>
+2026-06-28 09:39:20 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0A63860> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:39:20 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B0D790>
+2026-06-28 09:39:20 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:39:20 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:39:20 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:39:20 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:39:20 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:39:21 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'31feaaba08e1c0d137e6f89d2bdc0417'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:39:19 GMT'), (b'EO-LOG-UUID', b'12049299272438570672'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:39:21 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:39:21 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:39:30 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 89, "output_tokens": 740}
+2026-06-28 09:39:30 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:39:30 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:39:30 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:39:58 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:39:58 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B0DA90>
+2026-06-28 09:39:58 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0A636F0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:39:58 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA08EDBD0>
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'a125c6fae5af19ca07f0a3f6323ee6df'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:39:57 GMT'), (b'EO-LOG-UUID', b'18009247353195841514'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:39:58 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:39:58 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:39:59 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 548, "output_tokens": 75}
+2026-06-28 09:39:59 | INFO  | 7b777068bfe5 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/context.py"}
+2026-06-28 09:39:59 | INFO  | 7b777068bfe5 | okagent.tools.read_file | file=okagent/context.py size=8311 lines=278 offset=0 limit=278 duration_ms=1
+2026-06-28 09:39:59 | INFO  | 7b777068bfe5 | okagent.chat | Tool call done: read_file duration_ms=1 result_ok
+2026-06-28 09:39:59 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:39:59 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA220AFC0>
+2026-06-28 09:39:59 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0A535F0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:39:59 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA088CF50>
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:39:59 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:40:00 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'48421ffa2d7a07191f9bbe938d613f1b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:39:58 GMT'), (b'EO-LOG-UUID', b'4839797755654032839'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:40:00 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:40:00 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:40:08 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 2358, "output_tokens": 858}
+2026-06-28 09:40:08 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:40:08 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:40:08 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:42:04 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:42:04 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA08DE0D0>
+2026-06-28 09:42:04 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA068CCB0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:42:04 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B02F00>
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'acd502d4d20078598a35c33909c5e81e'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:42:03 GMT'), (b'EO-LOG-UUID', b'9033134749405582793'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:42:04 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:42:04 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:42:06 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 896, "output_tokens": 123}
+2026-06-28 09:42:06 | INFO  | ef3c23952b67 | okagent.chat | Tool call start: read_file params={"file_path": "okagent/trace.py"}
+2026-06-28 09:42:06 | INFO  | ef3c23952b67 | okagent.tools.read_file | file=okagent/trace.py size=2886 lines=105 offset=0 limit=105 duration_ms=0
+2026-06-28 09:42:06 | INFO  | ef3c23952b67 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:42:06 | INFO  | a9cb89a4167c | okagent.chat | Tool call start: read_file params={"file_path": "okagent/main.py"}
+2026-06-28 09:42:06 | INFO  | a9cb89a4167c | okagent.tools.read_file | file=okagent/main.py size=2726 lines=83 offset=0 limit=83 duration_ms=0
+2026-06-28 09:42:06 | INFO  | a9cb89a4167c | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:42:06 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:42:06 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B948D0>
+2026-06-28 09:42:06 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0A0E3C0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:42:06 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA20469D0>
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'aeb086eea00bb628814eac6446e295b5'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:42:05 GMT'), (b'EO-LOG-UUID', b'7032460551070417710'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:42:06 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:42:06 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:42:15 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 1927, "output_tokens": 900}
+2026-06-28 09:42:15 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:42:15 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:42:15 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:45:19 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:45:19 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0875F60>
+2026-06-28 09:45:19 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0A0E3C0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:45:19 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA07B82F0>
+2026-06-28 09:45:19 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:19 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:45:19 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:45:19 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:45:19 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:20 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'31bda5af87ff5f980bc2ff775b38105d'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:45:18 GMT'), (b'EO-LOG-UUID', b'16009741595817989481'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:45:20 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:45:20 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:45:22 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 883, "output_tokens": 190}
+2026-06-28 09:45:22 | INFO  | 8acecb489e98 | okagent.chat | Tool call start: read_file params={"file_path": "okagent_history/trace.jsonl"}
+2026-06-28 09:45:22 | INFO  | 8acecb489e98 | okagent.tools.read_file | file=okagent_history/trace.jsonl size=11406 lines=24 offset=0 limit=24 duration_ms=2
+2026-06-28 09:45:22 | INFO  | 8acecb489e98 | okagent.chat | Tool call done: read_file duration_ms=2 result_ok
+2026-06-28 09:45:22 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:45:22 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B8FBF0>
+2026-06-28 09:45:22 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA077A490> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:45:22 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B8D8B0>
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'58687f035abbf374435b0b6233ef6bae'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:45:21 GMT'), (b'EO-LOG-UUID', b'3433821536656732716'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:45:22 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:45:22 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:45:28 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 4298, "output_tokens": 706}
+2026-06-28 09:45:28 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:45:28 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:45:28 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:45:55 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:45:55 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0BA19F0>
+2026-06-28 09:45:55 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0659BA0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:45:55 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C08050>
+2026-06-28 09:45:55 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:55 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:45:55 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:45:55 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:45:55 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:56 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'6dcaa1d5dd97e53126aa6aaced45d0ab'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:45:54 GMT'), (b'EO-LOG-UUID', b'4205001198966856'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:45:56 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:45:56 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:45:57 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 757, "output_tokens": 68}
+2026-06-28 09:45:57 | INFO  | 21737ccf6b1a | okagent.chat | Tool call start: find_files params={"pattern": "tests/**/*.py"}
+2026-06-28 09:45:57 | INFO  | 21737ccf6b1a | okagent.tools.find_files | Found 11 file(s) matching pattern=tests/**/*.py
+2026-06-28 09:45:57 | INFO  | 21737ccf6b1a | okagent.chat | Tool call done: find_files duration_ms=7 result_ok
+2026-06-28 09:45:57 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:45:57 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA21F1130>
+2026-06-28 09:45:57 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0B1B490> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:45:57 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C2E710>
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'2b8389d8f59ce9db6e7a6d25171bc65f'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:45:56 GMT'), (b'EO-LOG-UUID', b'12291200628587074847'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:45:57 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:45:57 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:45:59 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 284, "output_tokens": 171}
+2026-06-28 09:45:59 | INFO  | 9c44ad3353e4 | okagent.chat | Tool call start: read_file params={"file_path": "tests/__init__.py"}
+2026-06-28 09:45:59 | INFO  | 9c44ad3353e4 | okagent.tools.read_file | file=tests/__init__.py size=0 lines=1 offset=0 limit=1 duration_ms=1
+2026-06-28 09:45:59 | INFO  | 9c44ad3353e4 | okagent.chat | Tool call done: read_file duration_ms=1 result_ok
+2026-06-28 09:45:59 | INFO  | 3f600f90fc23 | okagent.chat | Tool call start: read_file params={"file_path": "tests/conftest.py"}
+2026-06-28 09:45:59 | INFO  | 3f600f90fc23 | okagent.tools.read_file | file=tests/conftest.py size=2986 lines=109 offset=0 limit=109 duration_ms=0
+2026-06-28 09:45:59 | INFO  | 3f600f90fc23 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:45:59 | INFO  | bb5e4e9f120b | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_tools.py"}
+2026-06-28 09:45:59 | INFO  | bb5e4e9f120b | okagent.tools.read_file | file=tests/test_tools.py size=11454 lines=324 offset=0 limit=324 duration_ms=0
+2026-06-28 09:45:59 | INFO  | bb5e4e9f120b | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:45:59 | INFO  | 4576335b83f5 | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_context.py"}
+2026-06-28 09:45:59 | INFO  | 4576335b83f5 | okagent.tools.read_file | file=tests/test_context.py size=11581 lines=323 offset=0 limit=323 duration_ms=0
+2026-06-28 09:45:59 | INFO  | 4576335b83f5 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:45:59 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:45:59 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B7FA70>
+2026-06-28 09:45:59 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0B1F410> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:45:59 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B7ED00>
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:45:59 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:46:00 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'3c2ea42196d06018b14af23f21864ece'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:45:59 GMT'), (b'EO-LOG-UUID', b'13135359254333019107'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:46:00 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:46:00 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:46:03 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 8002, "output_tokens": 298}
+2026-06-28 09:46:03 | INFO  | 7bf0133c1cde | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_session.py"}
+2026-06-28 09:46:03 | INFO  | 7bf0133c1cde | okagent.tools.read_file | file=tests/test_session.py size=6019 lines=196 offset=0 limit=196 duration_ms=0
+2026-06-28 09:46:03 | INFO  | 7bf0133c1cde | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | INFO  | 5f80b84ee070 | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_session_manager.py"}
+2026-06-28 09:46:03 | INFO  | 5f80b84ee070 | okagent.tools.read_file | file=tests/test_session_manager.py size=6606 lines=195 offset=0 limit=195 duration_ms=0
+2026-06-28 09:46:03 | INFO  | 5f80b84ee070 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | INFO  | 6856931a8c92 | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_trace.py"}
+2026-06-28 09:46:03 | INFO  | 6856931a8c92 | okagent.tools.read_file | file=tests/test_trace.py size=7109 lines=230 offset=0 limit=230 duration_ms=0
+2026-06-28 09:46:03 | INFO  | 6856931a8c92 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | INFO  | 32d8520911b1 | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_errors.py"}
+2026-06-28 09:46:03 | INFO  | 32d8520911b1 | okagent.tools.read_file | file=tests/test_errors.py size=4197 lines=137 offset=0 limit=137 duration_ms=0
+2026-06-28 09:46:03 | INFO  | 32d8520911b1 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | INFO  | 43862254c95f | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_types.py"}
+2026-06-28 09:46:03 | INFO  | 43862254c95f | okagent.tools.read_file | file=tests/test_types.py size=3755 lines=106 offset=0 limit=106 duration_ms=0
+2026-06-28 09:46:03 | INFO  | 43862254c95f | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | INFO  | e44907c84c01 | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_providers.py"}
+2026-06-28 09:46:03 | INFO  | e44907c84c01 | okagent.tools.read_file | file=tests/test_providers.py size=4125 lines=117 offset=0 limit=117 duration_ms=0
+2026-06-28 09:46:03 | INFO  | e44907c84c01 | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | INFO  | c3ae10497c9c | okagent.chat | Tool call start: read_file params={"file_path": "tests/test_tool_param_validation.py"}
+2026-06-28 09:46:03 | INFO  | c3ae10497c9c | okagent.tools.read_file | file=tests/test_tool_param_validation.py size=5108 lines=155 offset=0 limit=155 duration_ms=0
+2026-06-28 09:46:03 | INFO  | c3ae10497c9c | okagent.chat | Tool call done: read_file duration_ms=0 result_ok
+2026-06-28 09:46:03 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 09:46:03 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C2F2F0>
+2026-06-28 09:46:03 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA20129F0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 09:46:03 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C2C320>
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 09:46:03 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 09:46:04 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'726c851fe4941cdff033ceaec6b90a8b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 01:46:02 GMT'), (b'EO-LOG-UUID', b'1406640842776276609'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 09:46:04 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 09:46:04 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 09:46:22 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 11458, "output_tokens": 2010}
+2026-06-28 09:46:22 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 09:46:22 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 09:46:22 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 11:19:29 | INFO  | - | okagent.context | Compressed 8 turns (72 -> 73 messages)
+2026-06-28 11:19:29 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 11:19:29 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA07C4AF0>
+2026-06-28 11:19:29 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0AF6AD0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 11:19:29 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C0E490>
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'9a2800d8ba9f9aba21d578437b34a6c7'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 03:19:28 GMT'), (b'EO-LOG-UUID', b'15017475575840080162'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 11:19:29 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 11:19:29 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 11:19:33 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 34721, "output_tokens": 65}
+2026-06-28 11:19:33 | INFO  | f50d92989a37 | okagent.chat | Tool call start: read_file params={"file_path": "www.txt"}
+2026-06-28 11:19:33 | WARNING | f50d92989a37 | okagent.tools.read_file | File not found: www.txt
+2026-06-28 11:19:33 | ERROR | f50d92989a37 | okagent.chat | Tool call failed: read_file duration_ms=1 error=File not found: 'www.txt'
+2026-06-28 11:19:33 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 11:19:33 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C0AF30>
+2026-06-28 11:19:33 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA0B4FCE0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 11:19:33 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C0BBB0>
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'3952f11967df5f2f1bbb8512763fcfbc'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 03:19:32 GMT'), (b'EO-LOG-UUID', b'6876716889725340341'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 11:19:33 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 11:19:33 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 11:19:35 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 101, "output_tokens": 114}
+2026-06-28 11:19:35 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 11:19:35 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 11:19:35 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 11:19:47 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 11:19:47 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0898320>
+2026-06-28 11:19:47 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA1FC5F50> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 11:19:47 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA21F1180>
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'7654cf35aa02fe3a0e472e8d3d4c7be6'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 03:19:46 GMT'), (b'EO-LOG-UUID', b'17870726289352649916'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 11:19:47 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 11:19:47 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 11:19:48 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 161, "output_tokens": 68}
+2026-06-28 11:19:48 | INFO  | edc1419c05d1 | okagent.chat | Tool call start: read_file params={"file_path": "www"}
+2026-06-28 11:19:48 | INFO  | edc1419c05d1 | okagent.tools.read_file | file=www size=474 lines=15 offset=0 limit=15 duration_ms=8
+2026-06-28 11:19:48 | INFO  | edc1419c05d1 | okagent.chat | Tool call done: read_file duration_ms=8 result_ok
+2026-06-28 11:19:49 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 11:19:49 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0C0FC50>
+2026-06-28 11:19:49 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000017CA1FC6A50> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 11:19:49 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000017CA0B7EDA0>
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'a5f5f344815b53448cf264e84832f308'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 03:19:48 GMT'), (b'EO-LOG-UUID', b'7794760864957263675'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 11:19:49 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 11:19:49 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 11:19:51 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 263, "output_tokens": 188}
+2026-06-28 11:19:51 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 11:19:51 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 11:19:51 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:04:07 | INFO  | - | okagent.session_manager | Created session 85f02074f9c3
+2026-06-28 13:04:07 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 13:04:17 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:04:17 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B6DBCB0>
+2026-06-28 13:04:17 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B7A9130> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:04:17 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B79E850>
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'33b2cf85ff865343bed98a4917283323'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:04:16 GMT'), (b'EO-LOG-UUID', b'4847699008244855650'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:04:17 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:04:17 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:04:22 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 46, "output_tokens": 307}
+2026-06-28 13:04:22 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:04:22 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:04:22 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:04:39 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:04:39 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578BCDA490>
+2026-06-28 13:04:39 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B7A9D00> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:04:39 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B8250F0>
+2026-06-28 13:04:39 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:04:39 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:04:39 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:04:39 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:04:39 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:04:40 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'64e130b6474f49a8c5fce2fcd35cec8b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:04:39 GMT'), (b'EO-LOG-UUID', b'8269801522547651393'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:04:40 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:04:40 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:04:53 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 336, "output_tokens": 1193}
+2026-06-28 13:04:53 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:04:53 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:04:53 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:05:00 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:05:00 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B825810>
+2026-06-28 13:05:00 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B65A5B0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:05:00 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B80B2F0>
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'e30e7d2987c9c7e34cdb85b5e01ebfb8'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:04:59 GMT'), (b'EO-LOG-UUID', b'10200203729822671199'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:05:00 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:05:00 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:05:08 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 1114, "output_tokens": 809}
+2026-06-28 13:05:08 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:05:08 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:05:08 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:05:38 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:05:38 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B7D6140>
+2026-06-28 13:05:38 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B65B450> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:05:38 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B47D150>
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'ef11a755d4fbb4c330f129aaf1c30b5c'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:05:37 GMT'), (b'EO-LOG-UUID', b'3472089678965432714'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:05:38 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:05:38 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:05:40 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 885, "output_tokens": 132}
+2026-06-28 13:05:40 | INFO  | 5e21353a3f9e | okagent.chat | Tool call start: execute_command params={"command": "pwd && ls -la"}
+2026-06-28 13:05:40 | INFO  | 5e21353a3f9e | okagent.tools.execute_command | cmd=pwd && ls -la timeout=120 cwd=D:\new_agent
+2026-06-28 13:05:40 | INFO  | 5e21353a3f9e | okagent.tools.execute_command | cmd=pwd && ls -la exit=1 duration_ms=23
+2026-06-28 13:05:40 | ERROR | 5e21353a3f9e | okagent.chat | Tool call failed: execute_command duration_ms=23 error=None
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | response_closed.started
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | response_closed.complete
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B7F6D50>
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B3A2DA0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B84F250>
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | send_request_body.complete
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'a62ae71dd6539c60da3c330f928319e5'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:05:40 GMT'), (b'EO-LOG-UUID', b'7139186526144437660'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:05:41 | INFO  | 5e21353a3f9e | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:05:41 | DEBUG | 5e21353a3f9e | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:05:42 | DEBUG | 5e21353a3f9e | okagent.agent | Token usage: {"input_tokens": 246, "output_tokens": 90}
+2026-06-28 13:05:42 | INFO  | cded7c8bce8d | okagent.chat | Tool call start: execute_command params={"command": "echo %cd%"}
+2026-06-28 13:05:42 | INFO  | cded7c8bce8d | okagent.tools.execute_command | cmd=echo %cd% timeout=120 cwd=D:\new_agent
+2026-06-28 13:05:42 | INFO  | cded7c8bce8d | okagent.tools.execute_command | cmd=echo %cd% exit=0 duration_ms=31
+2026-06-28 13:05:42 | INFO  | cded7c8bce8d | okagent.chat | Tool call done: execute_command duration_ms=31 result_ok
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | response_closed.started
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | response_closed.complete
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B877D40>
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B3A3BB0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578CF089B0>
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | send_request_body.complete
+2026-06-28 13:05:42 | DEBUG | cded7c8bce8d | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:43 | DEBUG | cded7c8bce8d | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'b2e5a7e153cb28b2a98ea92961eb4052'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:05:42 GMT'), (b'EO-LOG-UUID', b'3491958710301002952'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:05:43 | INFO  | cded7c8bce8d | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:05:43 | DEBUG | cded7c8bce8d | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:05:48 | DEBUG | cded7c8bce8d | okagent.agent | Token usage: {"input_tokens": 204, "output_tokens": 530}
+2026-06-28 13:05:48 | INFO  | 2df8d47085b5 | okagent.chat | Tool call start: write_file params={"file_path": "毛泽东诗词.txt", "content": "====================\n毛泽东诗词选\n====================\n\n一、沁园春·长沙\n（1925年）\n\n独立寒秋，湘江北去，橘子洲头。\n看万山红遍，层林尽染；漫江碧透，百舸争流。\n鹰击长空，鱼翔浅底，万类霜天竞自由。\n怅寥廓，问苍茫大地，谁主沉浮？\n\n携来百侣曾游。忆往昔峥嵘岁月稠。\n恰同学少年，风华正茂；书生意气，挥斥方遒。\n指点江山，激扬文字，粪土当年万户侯。\n曾记否，到中流击水，浪遏飞舟？\n\n\n二、沁园春·雪\n（1936年2月）\n\n北国风光，千里冰封，万里雪飘。\n望长城内外，惟余莽莽；大河上下，顿失滔滔。\n山舞银蛇，原驰蜡象，欲与天公试比高。\n须晴日，看红装素裹，分外妖娆。\n\n江山如此多娇，引无数英雄竞折腰。\n惜秦皇汉武，略输文采；唐宗宋祖，稍逊风骚。\n一代天骄，成吉思汗，只识弯弓射大雕。\n俱往矣，数风流人物，还看今朝。\n"}
+2026-06-28 13:05:48 | INFO  | 2df8d47085b5 | okagent.tools.write_file | file=毛泽东诗词.txt size=1025 duration_ms=9
+2026-06-28 13:05:48 | INFO  | 2df8d47085b5 | okagent.chat | Tool call done: write_file duration_ms=10 result_ok
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | response_closed.started
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | response_closed.complete
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B4D65F0>
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B870050> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B8935B0>
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | send_request_body.complete
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'2a6a313ffb0a35c4da2f69be5547e26b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:05:47 GMT'), (b'EO-LOG-UUID', b'11882666374087891477'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:05:48 | INFO  | 2df8d47085b5 | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:05:48 | DEBUG | 2df8d47085b5 | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:05:49 | DEBUG | 2df8d47085b5 | okagent.agent | Token usage: {"input_tokens": 183, "output_tokens": 23}
+2026-06-28 13:05:49 | DEBUG | 2df8d47085b5 | httpcore.http11 | response_closed.started
+2026-06-28 13:05:49 | DEBUG | 2df8d47085b5 | httpcore.http11 | response_closed.complete
+2026-06-28 13:05:49 | DEBUG | 2df8d47085b5 | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:06:12 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:06:12 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578CE572B0>
+2026-06-28 13:06:12 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B75A160> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:06:12 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578CDA07D0>
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'c0a28e2be959d95a4a1db4952760a557'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:06:11 GMT'), (b'EO-LOG-UUID', b'4399312335842285864'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:06:12 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:06:12 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:06:13 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 68, "output_tokens": 66}
+2026-06-28 13:06:13 | INFO  | d59982c4e49c | okagent.chat | Tool call start: read_file params={"file_path": "毛泽东诗词.txt"}
+2026-06-28 13:06:13 | INFO  | d59982c4e49c | okagent.tools.read_file | file=毛泽东诗词.txt size=1025 lines=31 offset=0 limit=31 duration_ms=6
+2026-06-28 13:06:13 | INFO  | d59982c4e49c | okagent.chat | Tool call done: read_file duration_ms=6 result_ok
+2026-06-28 13:06:13 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:06:13 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578CDA0F50>
+2026-06-28 13:06:13 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B75B9D0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:06:13 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578CEF33E0>
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'a8fc2b30bdf5c5af5dead3517f7bb73d'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:06:12 GMT'), (b'EO-LOG-UUID', b'1957290835601272277'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:06:13 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:06:13 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:06:16 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 484, "output_tokens": 139}
+2026-06-28 13:06:16 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:06:16 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:06:16 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:06:54 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:06:54 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B886410>
+2026-06-28 13:06:54 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B3BCCB0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:06:54 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B51BF70>
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'ccc9c21e2fcf9eba5cdba9370eba6ebb'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:06:53 GMT'), (b'EO-LOG-UUID', b'17725830241824998455'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:06:54 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:06:54 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:06:57 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 236, "output_tokens": 238}
+2026-06-28 13:06:57 | INFO  | 1296a877f071 | okagent.chat | Tool call start: search params={"query": "Claude API context window limit compression threshold 2025"}
+2026-06-28 13:06:57 | INFO  | 1296a877f071 | okagent.tools.search | query=Claude API context window limit compression threshold 2025 matched=default duration_ms=301
+2026-06-28 13:06:57 | INFO  | 1296a877f071 | okagent.chat | Tool call done: search duration_ms=301 result_ok
+2026-06-28 13:06:57 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:06:57 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B51A710>
+2026-06-28 13:06:57 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B7062B0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:06:57 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578B80D010>
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:06:57 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:06:58 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'95e2e739da9424e41cb853e0f92c8cb4'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:06:57 GMT'), (b'EO-LOG-UUID', b'15714239810634210325'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:06:58 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:06:58 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:07:05 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 232, "output_tokens": 432}
+2026-06-28 13:07:05 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:07:05 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:07:05 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:07:16 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:07:16 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578BCEE2D0>
+2026-06-28 13:07:16 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001578B4AABA0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:07:16 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001578BCEFDD0>
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'43855906e73a071fa9e1329e90e636cf'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:07:15 GMT'), (b'EO-LOG-UUID', b'16322958172231174518'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:07:16 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:07:16 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:07:22 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 400, "output_tokens": 287}
+2026-06-28 13:07:22 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:07:22 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:07:22 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:07:51 | INFO  | - | okagent.session_manager | Created session d8b92cd66229
+2026-06-28 13:07:51 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 13:08:03 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:08:03 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000018796853CB0>
+2026-06-28 13:08:03 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000018796925130> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:08:03 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000187969165D0>
+2026-06-28 13:08:03 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:08:03 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:08:03 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:08:03 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:08:03 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:08:04 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'9f1e58e672400ad88cf6642650191fbb'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:08:03 GMT'), (b'EO-LOG-UUID', b'14174701270305212366'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:08:04 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:08:04 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:08:06 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 50, "output_tokens": 144}
+2026-06-28 13:08:06 | INFO  | 7eb4208a315c | okagent.chat | Tool call start: write_file params={"file_path": "user_preferences.json", "content": "{\n  \"favorite_activity\": \"打篮球\",\n  \"timestamp\": \"2025-07-15\"\n}\n"}
+2026-06-28 13:08:06 | INFO  | 7eb4208a315c | okagent.tools.write_file | file=user_preferences.json size=72 duration_ms=1
+2026-06-28 13:08:06 | INFO  | 7eb4208a315c | okagent.chat | Tool call done: write_file duration_ms=1 result_ok
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | response_closed.started
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | response_closed.complete
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000018796AA9A90>
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x0000018796925D00> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x0000018796999CD0>
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | send_request_body.complete
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'6143e896f735b24bfc688ef39e6fcc8b'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:08:05 GMT'), (b'EO-LOG-UUID', b'3606500134914779255'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:08:06 | INFO  | 7eb4208a315c | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:08:06 | DEBUG | 7eb4208a315c | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:08:08 | DEBUG | 7eb4208a315c | okagent.agent | Token usage: {"input_tokens": 132, "output_tokens": 71}
+2026-06-28 13:08:08 | DEBUG | 7eb4208a315c | httpcore.http11 | response_closed.started
+2026-06-28 13:08:08 | DEBUG | 7eb4208a315c | httpcore.http11 | response_closed.complete
+2026-06-28 13:08:08 | DEBUG | 7eb4208a315c | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:08:38 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 13:08:47 | DEBUG | - | httpcore.connection | connect_tcp.started host='api.deepseek.com' port=443 local_address=None timeout=120 socket_options=None
+2026-06-28 13:08:47 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001414E8FBCB0>
+2026-06-28 13:08:47 | DEBUG | - | httpcore.connection | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001414E9CD130> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:08:47 | DEBUG | - | httpcore.connection | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001414E9AE5D0>
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'openresty'), (b'Content-Type', b'text/event-stream; charset=utf-8'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'a270a72b7d0ea23d166fb98d7592917c'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'Cache-Control', b'no-cache'), (b'Age', b'0'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:08:46 GMT'), (b'EO-LOG-UUID', b'8510992364564080977'), (b'EO-Cache-Status', b'MISS')])
+2026-06-28 13:08:47 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:08:47 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:08:51 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 181, "output_tokens": 225}
+2026-06-28 13:08:51 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:08:51 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:08:51 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()
+2026-06-28 13:28:13 | INFO  | - | okagent.session_manager | Created session 6332667bdff4
+2026-06-28 13:28:13 | DEBUG | - | asyncio | Using proactor: IocpProactor
+2026-06-28 13:28:24 | DEBUG | - | httpcore.connection | connect_tcp.started host='127.0.0.1' port=7890 local_address=None timeout=120 socket_options=None
+2026-06-28 13:28:24 | DEBUG | - | httpcore.connection | connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001AE8F0082F0>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'CONNECT']>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'CONNECT']>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'CONNECT']>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'Connection established', [])
+2026-06-28 13:28:24 | DEBUG | - | httpcore.proxy | start_tls.started ssl_context=<ssl.SSLContext object at 0x000001AE8EDF25B0> server_hostname='api.deepseek.com' timeout=120
+2026-06-28 13:28:24 | DEBUG | - | httpcore.proxy | start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000001AE8F000410>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_headers.started request=<Request [b'POST']>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_headers.complete
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_body.started request=<Request [b'POST']>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | send_request_body.complete
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | receive_response_headers.started request=<Request [b'POST']>
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'text/event-stream; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sun, 28 Jun 2026 05:28:24 GMT'), (b'X-Content-Type-Options', b'nosniff'), (b'Server', b'elb'), (b'cache-control', b'no-cache'), (b'vary', b'origin, access-control-request-method, access-control-request-headers'), (b'access-control-allow-credentials', b'true'), (b'x-ds-trace-id', b'3ff92accc11c8f6a880248fdb899c261'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 6c61f5402887837e921949a7dd379382.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'NRT12-P3'), (b'X-Amz-Cf-Id', b'2Mm0gQI_nRc24WFQz02a1TvixSEEoMF1cNI44aygD3j-aCD4N9fdVw==')])
+2026-06-28 13:28:24 | INFO  | - | httpx | HTTP Request: POST https://api.deepseek.com/anthropic/v1/messages "HTTP/1.1 200 OK"
+2026-06-28 13:28:24 | DEBUG | - | httpcore.http11 | receive_response_body.started request=<Request [b'POST']>
+2026-06-28 13:28:29 | DEBUG | - | okagent.agent | Token usage: {"input_tokens": 48, "output_tokens": 281}
+2026-06-28 13:28:29 | DEBUG | - | httpcore.http11 | response_closed.started
+2026-06-28 13:28:29 | DEBUG | - | httpcore.http11 | response_closed.complete
+2026-06-28 13:28:29 | DEBUG | - | httpcore.http11 | receive_response_body.failed exception=GeneratorExit()

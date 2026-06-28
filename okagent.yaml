@@ -1,0 +1,4 @@
+api_key: "sk-605fa441428f45d6b79bc1a9359f3191"
+base_url: "https://api.deepseek.com/anthropic"
+model: "deepseek-v4-pro"
+protocol: anthropic

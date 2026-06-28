@@ -1,0 +1,11 @@
+# OKAgent configuration
+# Copy this file to okagent.yaml and fill in your credentials
+
+protocol: "anthropic"          # "anthropic" or "openai"
+model: "claude-sonnet-4-6"     # model ID
+base_url: "https://api.anthropic.com"  # API base URL
+api_key: "your-api-key-here"   # your API key
+
+# Optional: Claude Extended Thinking
+# thinking_enabled: true
+# thinking_budget: 4000
