@@ -19,11 +19,10 @@ okagent
 ```
 
 ## 目录文件
-AI Prompt 构建项目用的提示词 和相关skill
 ARCHITECTURE  架构设计作答
 ISSUES 出现的问题和解决记录
-功能展示  操作视频的压缩包
-
+由于篇幅限制
+视频与AI Prompt存入了网盘 https://www.alipan.com/s/VauLTAFthth
 ## 系统设计
 
 ```
